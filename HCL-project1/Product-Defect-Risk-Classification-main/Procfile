@@ -1,0 +1,1 @@
+web: cd Product-Defect-Risk-Classification-main && uvicorn backend.main:app --host 0.0.0.0 --port $PORT
